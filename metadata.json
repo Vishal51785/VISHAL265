@@ -1,0 +1,7 @@
+{
+  "name": "AI-Powered Interior Design",
+  "description": "A smart, AI-driven solution for room redesigns, allowing users to visualize different interior styles using advanced image processing and Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
